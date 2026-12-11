@@ -6,11 +6,11 @@ One Claude Code skill, `/replica-all`, that runs the eleven `replica-*` skills i
 recon → architect → design → build → backend → test → diff → entrepreneur → brand → launch → deploy
 ```
 
-Spanish version: [README.es.md](README.es.md). The skill itself is written in Spanish.
+Spanish version: [README.es.md](README.es.md). The skill comes in two languages, English and Spanish: you pick one when you install it (see [Install](#install)).
 
 ## Requirements
 
-This skill only directs the work. The eleven `replica-*` skills (`replica-recon`, `replica-architect`, `replica-design`, `replica-build`, `replica-backend`, `replica-test`, `replica-diff`, `replica-entrepreneur`, `replica-brand`, `replica-launch`, `replica-deploy`) are **not included** and must be installed separately. If one is missing, the skill says so and does that phase by hand.
+This skill only directs the work. The eleven `replica-*` skills from [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) (MIT, by Jake Schincariol) (`replica-recon`, `replica-architect`, `replica-design`, `replica-build`, `replica-backend`, `replica-test`, `replica-diff`, `replica-entrepreneur`, `replica-brand`, `replica-launch`, `replica-deploy`) are **not included** and must be installed separately. `replica-all` is an independent add-on and is not affiliated with that project; a proposal to include it upstream is open as [pull request 60](https://github.com/Jakeschincariol/replica-skill/pull/60). If one is missing, the skill says so and does that phase by hand.
 
 ## What it does
 
@@ -26,13 +26,17 @@ This skill only directs the work. The eleven `replica-*` skills (`replica-recon`
 
 ## Install
 
-Copy `skills/replica-all` into your skills folder:
+Pick the language you want and copy that folder into your skills folder:
 
-```
-~/.claude/skills/replica-all/SKILL.md
+```bash
+# English
+cp -r en/replica-all ~/.claude/skills/
+
+# Spanish
+cp -r es/replica-all ~/.claude/skills/
 ```
 
-Then type `/replica-all`. It only runs when you type it (`disable-model-invocation`).
+Install only one of them (both are named `replica-all`). Then type `/replica-all`. It only runs when you type it (`disable-model-invocation`). The skill talks to you in your own language whichever version you pick; the version only sets the language of its instructions.
 
 ## License
 
